@@ -1,0 +1,9 @@
+img {
+    width: 400px;
+}
+body {
+    text-align: center;
+    font-family: 'Arial';
+    background: rgb(110, 60, 0);
+    color: rgb(255, 255, 255);
+}
